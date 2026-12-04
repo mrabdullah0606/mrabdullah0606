@@ -45,7 +45,7 @@ I don't just write code — I understand the business, own the problem, and deli
 
 **Databases**
 <br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite,supabase,firebase,elasticsearch&theme=dark&perline=8"/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite,supabase,firebase&theme=dark&perline=8"/>
 
 <br/>
 
@@ -57,7 +57,7 @@ I don't just write code — I understand the business, own the problem, and deli
 
 **AI, Tools & Design**
 <br/>
-<img src="https://skillicons.dev/icons?i=openai,tensorflow,pytorch,figma,postman,vscode,wordpress,github&theme=dark&perline=8"/>
+<img src="https://skillicons.dev/icons?i=openai,figma,postman,vscode,wordpress,github&theme=dark&perline=8"/>
 
 </div>
 
